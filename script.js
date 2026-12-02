@@ -133,6 +133,7 @@ function viderPanier() {
 
 // Calcule le total à payer
 function calculerTotal() {
+  total + produit.prix * ligne.quantite;
   let total = 0;
 
   panier.forEach(function (ligne) {
